@@ -10,12 +10,9 @@ node_modules
 dist
 dist-ssr
 *.local
-.env
-.env.*
 !.env.example
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -29,3 +26,4 @@ _reference-alexa/
 temp_interactive_push.bat
 config.bat
 .env.example
+branch_structure.json
